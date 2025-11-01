@@ -2,6 +2,8 @@
 
 !["Oh Virgen Inmaculada, Madre de Misericordia, salud de los enfermos, refugio de los pecadores y consuelo de los afligidos, conozco mis necesidades, mis penas, mis sufrimientos. Mírame con misericordia"](docs/lourdes.jpg)
 
+This work builds upon [An Approximate Solution to the Minimum Vertex Cover Problem: The Hallelujah Algorithm](https://www.preprints.org/manuscript/202510.2392/v1).
+
 ## The Milagro Experiment: Hallelujah's Experimental Evaluation on Real-World Large Graphs
 
 Frank Vega
