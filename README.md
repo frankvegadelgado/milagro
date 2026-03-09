@@ -2,7 +2,7 @@
 
 !["Oh Virgen Inmaculada, Madre de Misericordia, salud de los enfermos, refugio de los pecadores y consuelo de los afligidos, conozco mis necesidades, mis penas, mis sufrimientos. Mírame con misericordia"](docs/lourdes.jpg)
 
-This work builds upon [An Approximate Solution to the Minimum Vertex Cover Problem: The Hallelujah Algorithm](https://www.preprints.org/manuscript/202510.2392/v1).
+This work builds upon [An Approximate Solution to the Minimum Vertex Cover Problem: The Hallelujah Algorithm](https://www.preprints.org/manuscript/202510.2392/v2).
 
 ## The Milagro Experiment: Hallelujah's Experimental Evaluation on Real-World Large Graphs
 
@@ -255,7 +255,7 @@ Based on published results from recent vertex cover literature, we compare Halle
 | **MetaVC2** (Luo et al.) | ~1.010 | Moderate | Good (10^5 vertices) | 2019 | [6] |
 | **PLS** (Pullan) | ~1.020 | Moderate | Good (10^5 vertices) | 2006 | [7] |
 | **Hvala** (Vega) | ~1.007 | Moderate | Good (10^5 vertices) | 2025 | [8] |
-| **Hallelujah** (Vega) | **~1.065** | **Fast/Moderate** | **Excellent (10^7 vertices)** | **2025** | **This work [2]** |
+| **Hallelujah** (Vega) | **~1.065** | **Fast/Moderate** | **Excellent (10^7 vertices)** | **2026** | **This work [2]** |
 
 ### Challenging the Unique Games Conjecture
 
@@ -288,7 +288,7 @@ The consistent sub-2 approximation achieved by Hallelujah across this comprehens
 
 [1] Network Data Repository, "Large Graphs Collection." [Online]. Available: https://lcs.ios.ac.cn/~caisw/graphs.html
 
-[2] F. Vega, "Hallelujah: Approximate Vertex Cover Solver," dev.to, 2025. [Online]. Available: https://dev.to/frank_vega_987689489099bf/the-hallelujah-algorithm-4bgf
+[2] F. Vega, "Hallelujah: Approximate Vertex Cover Solver," dev.to, 2026. [Online]. Available: https://dev.to/frank_vega_987689489099bf/the-hallelujah-algorithm-4bgf
 
 [3] P. Zhang, et al., "A Novel Iterated Vertex-Cover Algorithm," *AAAI Conference on Artificial Intelligence*, 2023.
 
